@@ -8,7 +8,6 @@ SOLUTIONS_PART1 = {
 }
 SOLUTIONS_PART2 = {
     "sample1.txt": 525152,
-    "input.txt": -1,
 }
 
 
