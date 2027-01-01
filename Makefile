@@ -9,6 +9,11 @@ INPUTS = $(Y)/$(D)/input*.txt
 
 all: $(Y)/$(D)
 
+2026/$(D): $(Y)/$(D)/main.kt $(SAMPLES) $(INPUTS)
+	@kotlinc $(Y)/$(D)/main.kt -include-runtime -d $(Y)/$(D)/main.jar
+	@java -jar $(Y)/$(D)/main.jar $(SAMPLES) $(INPUTS)
+	@rm $(Y)/$(D)/main.jar
+
 2025/$(D): $(Y)/$(D)/main.c $(SAMPLES) $(INPUTS)
 	@gcc -o $(Y)/$(D)/main $(Y)/$(D)/main.c -lm -Wall -Wextra -Werror
 	@./$(Y)/$(D)/main $(SAMPLES) $(INPUTS)
