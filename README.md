@@ -8,6 +8,7 @@ make Y=${Y} D=${D}
 
 | Year | Language |
 | ---- | --- |
+| 2026 | [Kotlin](https://kotlinlang.org/) |
 | 2025 | C |
 | 2024 | [Lua](https://www.lua.org/) |
 | 2023 | [Python](https://www.python.org/) |
